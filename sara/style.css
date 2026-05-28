@@ -1,0 +1,97 @@
+body {
+    background: linear-gradient(135deg, #f5efe6 0%, #e8dcd0 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.cake-preview-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(142, 126, 107, 0.15);
+    text-align: center;
+    max-width: 480px;
+    width: 100%;
+    border: 1px solid #f0e6db;
+}
+
+h2 {
+    color: #8e7e6b;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+/* كعكة بيضاء بريستيج بلمسة ذهبية */
+.luxury-cake {
+    width: 280px;
+    height: 280px;
+    background: #ffffff;
+    border-radius: 50%;
+    margin: 0 auto;
+    position: relative;
+    border: 6px solid #e6c687; /* إطار ذهبي */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05), inset 0 0 20px rgba(230, 198, 135, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gold-rim {
+    width: 220px;
+    height: 220px;
+    border: 2px solid #e6c687;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* منطقة الصورة الدائرية وسط الكعكة */
+.sara-image-zone {
+    width: 100%;
+    height: 100%;
+}
+
+.sara-image-zone img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* باه تجي الفوطو مريغلة داخل الدويرة وما تكمشش */
+}
+
+.cake-flowers {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 24px;
+}
+
+/* تنسيق الكلمات والدعاء */
+.cake-writing {
+    margin-top: 30px;
+}
+
+.celebration-title {
+    font-size: 26px;
+    color: #b85c5c;
+    margin: 0 0 12px 0;
+    font-weight: 700;
+}
+
+.dua-paragraph {
+    font-size: 16px;
+    color: #5c554e;
+    line-height: 1.6;
+    margin: 0;
+    background: #faf6f0;
+    padding: 15px;
+    border-radius: 12px;
+    border-right: 4px solid #e6c687;
+}
